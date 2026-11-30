@@ -28839,7 +28839,7 @@ let mimicscreendata = [
                     </text>
                 </g>
                 <text id="ZOR01" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="819" y="240">J</tspan>
+                    <tspan x="819" y="240">L</tspan>
                 </text>
             <g id="Signal_ZOR03" transform="translate(968, 184) scale(-1, -1) translate(-293, -186.25)translate(284, 175.5)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
