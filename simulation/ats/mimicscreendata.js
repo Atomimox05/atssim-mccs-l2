@@ -1762,19 +1762,19 @@ let mimicscreendata = [
                 <tspan x="495" y="220">AJU_11</tspan>
             </text>
             <text id="AJU_13" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="585" y="190">AJU_13</tspan>
+                <tspan x="580" y="190">AJU_13</tspan>
             </text>
             <text id="AJU_15" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="640" y="190">AJU_15</tspan>
+                <tspan x="631" y="190">AJU_15</tspan>
             </text>
             <text id="AJU_17" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="690" y="190">AJU_17</tspan>
+                <tspan x="680" y="190">AJU_17</tspan>
             </text>
             <text id="RUI_01" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="750" y="190">RUI_01</tspan>
+                <tspan x="733" y="190">RUI_01</tspan>
             </text>
             <text id="RUI_03" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="820" y="214">RUI_03</tspan>
+                <tspan x="810" y="190">RUI_03</tspan>
             </text>
             <text id="RUI_05" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="880" y="190">RUI_05</tspan>
@@ -1800,28 +1800,25 @@ let mimicscreendata = [
                 <tspan x="225" y="364">AJU_04</tspan>
             </text>
             <text id="AJU_06" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="375" y="364">AJU_06</tspan>
+                <tspan x="345" y="364">AJU_06</tspan>
             </text>
             <text id="AJU_08" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="495" y="364">AJU_08</tspan>
+                <tspan x="460" y="364">AJU_08</tspan>
             </text>
             <text id="AJU_10" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="580" y="364">AJU_10</tspan>
             </text>
             <text id="AJU_12" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="640" y="364">AJU_12</tspan>
-            </text>
-            <text id="AJU_14" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="690" y="364">AJU_14</tspan>
+                <tspan x="675" y="364">AJU_12</tspan>
             </text>
             <text id="RUI_02" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="755" y="364">RUI_02</tspan>
+                <tspan x="780" y="364">RUI_02</tspan>
             </text>
             <text id="RUI_04" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="935" y="364">RUI_04</tspan>
+                <tspan x="940" y="364">RUI_04</tspan>
             </text>
             <text id="RUI_06" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="1040" y="364">RUI_06</tspan>
+                <tspan x="1055" y="342">RUI_06</tspan>
             </text>
             <text id="RUI_08" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="1105" y="364">RUI_08</tspan>
@@ -1855,19 +1852,17 @@ let mimicscreendata = [
             <!-- LAS ADJUNTAS (VÍA 1) (y=200) -->
             <line x1="47" y1="190" x2="47" y2="210" id="endOfLine" stroke="#888888" stroke-width="5"></line>
             <line x1="50" y1="200" x2="170" y2="200" class="TrackCircuit_AJU_01" stroke="#FFFF06" stroke-width="10"></line>  <!-- length: 8 → 80px -->
-            <line x1="548" y1="200" x2="630" y2="200" class="TrackCircuit_AJU_13" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="632" y1="200" x2="680" y2="200" class="TrackCircuit_AJU_15" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="682" y1="200" x2="730" y2="200" class="TrackCircuit_AJU_17" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="548" y1="200" x2="620" y2="200" class="TrackCircuit_AJU_13" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="622" y1="200" x2="670" y2="200" class="TrackCircuit_AJU_15" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="672" y1="200" x2="720" y2="200" class="TrackCircuit_AJU_17" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- LAS ADJUNTAS (VÍA 2) (y=350) -->  
             <line x1="47" y1="340" x2="47" y2="360" id="endOfLine" stroke="#888888" stroke-width="5"></line>
             <line x1="50" y1="350" x2="170" y2="350" class="TrackCircuit_AJU_02" stroke="#FFFF06" stroke-width="10"></line>  <!-- length: 8 → 80px -->  
             <line x1="172" y1="350" x2="245" y2="350" class="TrackCircuit_AJU_04" stroke="#FFFF06" stroke-width="10"></line>  <!-- length: 8 → 80px -->  
-            <line x1="393" y1="350" x2="470" y2="350" class="TrackCircuit_AJU_06" stroke="#FFFF06" stroke-width="10"></line> <!-- length: 10 → 100px -->
-            <line x1="472" y1="350" x2="546" y2="350" class="TrackCircuit_AJU_08" stroke="#FFFF06" stroke-width="10"></line> <!-- length: 10 → 100px -->
-            <line x1="548" y1="350" x2="630" y2="350" class="TrackCircuit_AJU_10" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="632" y1="350" x2="680" y2="350" class="TrackCircuit_AJU_12" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="682" y1="350" x2="730" y2="350" class="TrackCircuit_AJU_14" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="396" y1="350" x2="546" y2="350" class="TrackCircuit_AJU_08" stroke="#FFFF06" stroke-width="10"></line> <!-- length: 10 → 100px -->
+            <line x1="548" y1="350" x2="640" y2="350" class="TrackCircuit_AJU_10" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="642" y1="350" x2="740" y2="350" class="TrackCircuit_AJU_12" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- CV ADJUNTAS -->
             <g id="Point_AJU_A1" transform="translate(171, 163.3)">
@@ -1947,8 +1942,8 @@ let mimicscreendata = [
             </g>
 
             <!-- RUIZ PINEDA - Vía 1 (y=200) -->
-            <line x1="732" y1="200" x2="820" y2="200" class="TrackCircuit_RUI_01" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="822" y1="200" x2="850" y2="200" class="TrackCircuit_RUI_03" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="722" y1="200" x2="800" y2="200" class="TrackCircuit_RUI_01" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="802" y1="200" x2="850" y2="200" class="TrackCircuit_RUI_03" stroke="#FFFF06" stroke-width="10"></line>
             <g id="Point_RUI_A1" transform="translate(880, 189.9) scale(-1, 1) translate(-1081.8997, -341.8833)translate(1043.45, 315.2121)">
                 <line x1="41.9362375" y1="36.7879002" x2="66.3494268" y2="36.7879002" id="N" stroke="#FFFF06" stroke-width="10"></line>
                 <line x1="50.4416556" y1="5.96406803" x2="63.1324612" y2="5.96032618" id="C" stroke="#FFFF06" stroke-width="10" transform="translate(56.7871, 5.9622) scale(-1, 1) rotate(65) translate(-56.7871, -5.9622)"></line>
@@ -1970,9 +1965,9 @@ let mimicscreendata = [
             <line x1="1207" y1="200" x2="1260" y2="200" class="TrackCircuit_RUI_13" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- RUIZ PINEDA - Vía 2 (y=200) -->
-            <line x1="732" y1="350" x2="820" y2="350" class="TrackCircuit_RUI_02" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="742" y1="350" x2="850" y2="350" class="TrackCircuit_RUI_02" stroke="#FFFF06" stroke-width="10"></line>
             <g id="Point_RUI_A2" transform="translate(1019, 321) scale(-1, -1) translate(-402.2145, -323.0472)translate(349, 277.7)">
-                <line x1="66.4290698" y1="16.4121395" x2="249.42907" y2="16.3943778" id="B" stroke="#FFFF06" stroke-width="10"></line>
+                <line x1="66.4290698" y1="16.4121395" x2="219.42907" y2="16.3943778" id="B" stroke="#FFFF06" stroke-width="10"></line>
                 <line x1="40.4290698" y1="16.4121395" x2="66.4290698" y2="16.4121395" id="N" stroke="#FFFF06" stroke-width="10" transform="translate(53.4291, 16.4121) scale(1, -1) translate(-53.4291, -16.4121)"></line>
                 <line x1="36.9842752" y1="65.9797806" x2="91.0413066" y2="65.9940482" id="C" stroke="#FFFF06" stroke-width="10" transform="translate(64.0128, 65.9869) rotate(65) translate(-64.0128, -65.9869)"></line>
                 <line x1="32.9677535" y1="28.9909818" x2="60.5578284" y2="28.982847" id="R" stroke="#FFFF06" stroke-width="10" transform="translate(46.7628, 28.9869) scale(-1, -1) rotate(65) translate(-46.7628, -28.9869)"></line>
@@ -2048,26 +2043,26 @@ let mimicscreendata = [
                 <text id="AJU01" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
                     <tspan x="175" y="170">H</tspan>
                 </text>
-            <g id="Signal_AJU03" transform="translate(544, 184) scale(1, -1) translate(-167, -186.25)translate(158, 175.5)" stroke="#888888">
+            <g id="Signal_AJU03" transform="translate(541, 184) scale(1, -1) translate(-167, -186.25)translate(158, 175.5)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
             </g>
-                <g id="Button_AJU03" transform="translate(570, 180) scale(-1, 1) translate(-190, -183)translate(180, 173)">
+                <g id="Button_AJU03" transform="translate(567, 180) scale(-1, 1) translate(-190, -183)translate(180, 173)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_AJU03" transform="translate(557, 135)">
+                <g id="Cancel_AJU03" transform="translate(554, 135)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="AJU03" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="538" y="170">G</tspan>
+                    <tspan x="535" y="170">G</tspan>
                 </text>
             <text id="ZR1" font-family="CourierNewPS-BoldMT, Courier New" font-size="11" font-weight="bold" fill="#E0E0E0">
-                <tspan x="625" y="237.5">ZR1</tspan>
+                <tspan x="618" y="237.5">ZR1</tspan>
             </text>
-            <g id="ShuntingPanel_ZR1" transform="translate(625, 207)" stroke="#888888">
+            <g id="ShuntingPanel_ZR1" transform="translate(618, 205)" stroke="#888888">
                 <rect id="Rectangle" fill="#111214" x="4.5" y="10.5" width="11" height="11"></rect>
                 <polyline id="foot" transform="translate(2.5, 8) scale(-1, 1) translate(-2.5, -8)" points="5 0 5 16 7.57727214e-14 16"></polyline>
             </g>
@@ -2085,7 +2080,7 @@ let mimicscreendata = [
                 <text id="SP2" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
                     <tspan x="30" y="387.5">SP2</tspan>
                 </text>
-            <g id="Signal_AJU02" transform="translate(176, 367) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
+            <g id="Signal_AJU02" transform="translate(176, 366) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -2101,55 +2096,55 @@ let mimicscreendata = [
                 <text id="AJU02" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
                     <tspan x="175" y="387.5">E</tspan>
                 </text>
-            <g id="Signal_AJU04" transform="translate(533, 356)" stroke="#888888">
+            <g id="Signal_AJU04" transform="translate(531, 355)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
             </g>
-                <g id="Button_AJU04" transform="translate(569, 370) scale(-1, 1) translate(-190, -371)translate(180, 361)">
+                <g id="Button_AJU04" transform="translate(566, 370) scale(-1, 1) translate(-190, -371)translate(180, 361)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_AJU04" transform="translate(556, 389)">
+                <g id="Cancel_AJU04" transform="translate(553, 389)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="AJU04" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="535" y="387.5">F</tspan>
+                    <tspan x="534" y="387.5">F</tspan>
                 </text>
             <text id="ZR2" font-family="CourierNewPS-BoldMT, Courier New" font-size="11" font-weight="bold" fill="#E0E0E0">
-                <tspan x="625" y="320">ZR2</tspan>
+                <tspan x="640" y="320">ZR2</tspan>
             </text>
-            <g id="ShuntingPanel_ZR2" transform="translate(633, 334) scale(1, -1) translate(-555.5, -336.5)translate(548, 326)" stroke="#888888">
+            <g id="ShuntingPanel_ZR2" transform="translate(647, 334) scale(1, -1) translate(-555.5, -336.5)translate(548, 326)" stroke="#888888">
                 <rect id="Rectangle" fill="#111214" x="4.5" y="10.5" width="11" height="11"></rect>
                 <polyline id="foot" transform="translate(2.5, 8) scale(-1, 1) translate(-2.5, -8)" points="5 0 5 16 7.57727214e-14 16"></polyline>
             </g>
 
             <!-- SIGNALS RUIZ PINEDA VIA 1 -->
             <text id="ZR3" font-family="CourierNewPS-BoldMT, Courier New" font-size="11" font-weight="bold" fill="#E0E0E0">
-                <tspan x="715" y="169">ZR3</tspan>
+                <tspan x="703" y="169">ZR3</tspan>
             </text>
-            <g id="ShuntingPanel_ZR3" transform="translate(725, 184) scale(-1, -1) translate(-171.5, -186.5)translate(164, 176)" stroke="#888888">
+            <g id="ShuntingPanel_ZR3" transform="translate(717, 184) scale(-1, -1) translate(-171.5, -186.5)translate(164, 176)" stroke="#888888">
                 <rect id="Rectangle" fill="#111214" x="4.5" y="10.5" width="11" height="11"></rect>
                 <polyline id="foot" transform="translate(2.5, 8) scale(-1, 1) translate(-2.5, -8)" points="5 0 5 16 7.57727214e-14 16"></polyline>
             </g>
-            <g id="Signal_RUI01" transform="translate(825, 184) scale(-1, -1) translate(-293, -186.25)translate(284, 175.5)" stroke="#888888">
+            <g id="Signal_RUI01" transform="translate(805, 184) scale(-1, -1) translate(-293, -186.25)translate(284, 175.5)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
             </g>
-                <g id="Button_RUI01" transform="translate(789, 170)">
+                <g id="Button_RUI01" transform="translate(769, 170)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_RUI01" transform="translate(787, 135)">
+                <g id="Cancel_RUI01" transform="translate(767, 135)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="RUI01" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="825" y="170">K</tspan>
+                    <tspan x="805" y="170">K</tspan>
                 </text>
-            <g id="Signal_RUI03" transform="translate(1077, 206)" stroke="#888888">
+            <g id="Signal_RUI03" transform="translate(1075, 205)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -2162,14 +2157,14 @@ let mimicscreendata = [
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
-                <g id="Fleeting_RUI03" transform="translate(1100, 210)">
+                <g id="Fleeting_RUI03" transform="translate(1099, 210)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <text id="F" font-family="CourierNewPS-BoldMT, Courier New" font-size="17" font-weight="bold" fill="#FFFF06">
                         <tspan x="4.89916992" y="15">A</tspan>
                     </text>
                 </g>
                 <text id="RUI03" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="1080" y="238">J</tspan>
+                    <tspan x="1079" y="238">J</tspan>
                 </text>
             <g id="Signal_RUI05" transform="translate(1212, 216) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
@@ -2198,29 +2193,29 @@ let mimicscreendata = [
                 </g>
             
             <!-- SIGNALS RUIZ PINEDA VIA 2 -->
-            <g id="Signal_RUI02" transform="translate(824, 367.5) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
+            <g id="Signal_RUI02" transform="translate(858, 366) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
             </g>
-                <g id="Button_RUI02" transform="translate(789, 361)">
+                <g id="Button_RUI02" transform="translate(824, 361)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_RUI02" transform="translate(785, 386)">
+                <g id="Cancel_RUI02" transform="translate(820, 386)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="RUI02" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="824" y="387.5">C</tspan>
+                    <tspan x="857" y="387.5">C</tspan>
                 </text>
-                <g id="Fleeting_RUI02" transform="translate(820, 323)">
+                <g id="Fleeting_RUI02" transform="translate(852, 323)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <text id="F" font-family="CourierNewPS-BoldMT, Courier New" font-size="17" font-weight="bold" fill="#FFFF06">
                         <tspan x="4.89916992" y="15">A</tspan>
                     </text>
                 </g>
-            <g id="Signal_RUI04" transform="translate(1085, 334) scale(1, -1) translate(-167, -186.25)translate(158, 175.5)" stroke="#888888">
+            <g id="Signal_RUI04" transform="translate(1084, 334) scale(1, -1) translate(-167, -186.25)translate(158, 175.5)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -2234,9 +2229,9 @@ let mimicscreendata = [
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="RUI04" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="1080" y="320">D</tspan>
+                    <tspan x="1078" y="320">D</tspan>
                 </text>
-            <g id="Signal_RUI06" transform="translate(1212, 334) scale(-1, -1) translate(-293, -186.25)translate(284, 175.5)" stroke="#888888">
+            <g id="Signal_RUI06" transform="translate(1214, 334) scale(-1, -1) translate(-293, -186.25)translate(284, 175.5)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -2250,9 +2245,9 @@ let mimicscreendata = [
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="RUI06" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
-                    <tspan x="1210" y="320">E</tspan>
+                    <tspan x="1214" y="320">E</tspan>
                 </text>
-                <g id="Fleeting_RUI06" transform="translate(1178, 323)">
+                <g id="Fleeting_RUI06" transform="translate(1180, 323)">
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <text id="F" font-family="CourierNewPS-BoldMT, Courier New" font-size="17" font-weight="bold" fill="#FFFF06">
                         <tspan x="4.89916992" y="15">A</tspan>
@@ -2333,7 +2328,7 @@ let mimicscreendata = [
                 <polygon id="northbound" fill="#2b2d31" transform="translate(79.4445, 12.5) scale(-1, 1) translate(-79.4445, -12.5)" points="54 12.3553813 72.5193121 25 72.5193121 18.6776906 104.888994 18.6776906 104.888994 6.32230936 72.5193121 6.32230936 72.5193121 3.12250226e-15"></polygon>
             </g>
 
-            <g class="DirectionArrow_RUI_03" transform="translate(720, 72)">
+            <g class="DirectionArrow_RUI_03" transform="translate(705, 72)">
                 <polygon id="southbounddark" fill-opacity="0.5" fill="#E0E0E0" points="2.15027223e-18 13.3553813 18.5193121 26 18.5193121 19.6776906 50.8889937 19.6776906 50.8889937 7.32230936 18.5193121 7.32230936 18.5193121 1"></polygon>
                 <g id="southboundlight">
                     <use fill="black" fill-opacity="1" filter="url(#filter-eh8zdmkqnr-70)" xlink:href="#path-eh8zdmkqnr-69"></use>
@@ -2347,7 +2342,7 @@ let mimicscreendata = [
                 <polygon id="southbound" fill="#2b2d31" points="5.68455691e-14 12.3553813 18.5193121 25 18.5193121 18.6776906 50.8889937 18.6776906 50.8889937 6.32230936 18.5193121 6.32230936 18.5193121 3.12250226e-15"></polygon>
                 <polygon id="northbound" fill="#2b2d31" transform="translate(79.4445, 12.5) scale(-1, 1) translate(-79.4445, -12.5)" points="54 12.3553813 72.5193121 25 72.5193121 18.6776906 104.888994 18.6776906 104.888994 6.32230936 72.5193121 6.32230936 72.5193121 3.12250226e-15"></polygon>
             </g>
-            <g class="DirectionArrow_RUI_04" transform="translate(720, 457)">
+            <g class="DirectionArrow_RUI_04" transform="translate(740, 457)">
                 <polygon id="southbounddark" fill-opacity="0.5" fill="#E0E0E0" points="2.15027223e-18 13.3553813 18.5193121 26 18.5193121 19.6776906 50.8889937 19.6776906 50.8889937 7.32230936 18.5193121 7.32230936 18.5193121 1"></polygon>
                 <g id="southboundlight">
                     <use fill="black" fill-opacity="1" filter="url(#filter-eh8zdmkqnr-34)" xlink:href="#path-eh8zdmkqnr-33"></use>
@@ -2453,25 +2448,25 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_15" transform="translate(640, 110)" opacity="0">
+            <g class="TrainDescriber_AJU_15" transform="translate(630, 110)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_17" transform="translate(690, 110)" opacity="0">
+            <g class="TrainDescriber_AJU_17" transform="translate(680, 110)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_RUI_01" transform="translate(760, 110)" opacity="0">
+            <g class="TrainDescriber_RUI_01" transform="translate(740, 110)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_RUI_03" transform="translate(822, 110)" opacity="0">
+            <g class="TrainDescriber_RUI_03" transform="translate(810, 110)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
@@ -2527,37 +2522,31 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_06" transform="translate(385, 422)" opacity="0">
+            <g class="TrainDescriber_AJU_06" transform="translate(345, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_08" transform="translate(495, 422)" opacity="0">
+            <g class="TrainDescriber_AJU_08" transform="translate(460, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_10" transform="translate(575, 422)" opacity="0">
+            <g class="TrainDescriber_AJU_10" transform="translate(580, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_12" transform="translate(640, 422)" opacity="0">
+            <g class="TrainDescriber_AJU_12" transform="translate(675, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_AJU_14" transform="translate(690, 422)" opacity="0">
-                <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
-                <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
-                    <tspan x="6" y="13">-</tspan>
-                </text>
-            </g>
-            <g class="TrainDescriber_RUI_02" transform="translate(760, 422)" opacity="0">
+            <g class="TrainDescriber_RUI_02" transform="translate(780, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
@@ -2569,7 +2558,7 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_RUI_06" transform="translate(1060, 422)" opacity="0">
+            <g class="TrainDescriber_RUI_06" transform="translate(1055, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
@@ -7506,34 +7495,34 @@ let mimicscreendata = [
                 <tspan x="5" y="186">RUI_13</tspan>
             </text>
             <text id="RUI_15" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="40" y="166">RUI_15</tspan>
+                <tspan x="40" y="162">RUI_15</tspan>
             </text>
             <text id="RUI_17" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="135" y="166">RUI_17</tspan>
+                <tspan x="135" y="162">RUI_17</tspan>
             </text>
             <text id="CRC_09" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="20" y="316">CRC_09</tspan>
+                <tspan x="20" y="312">CRC_09</tspan>
             </text>
             <text id="Y_11" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="110" y="316">Y_11</tspan>
+                <tspan x="110" y="312">Y_11</tspan>
             </text>
             <text id="Y_13" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="170" y="316">Y_13</tspan>
+                <tspan x="170" y="312">Y_13</tspan>
             </text>
             <text id="Y_01" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="190" y="166">Y_01</tspan>
+                <tspan x="190" y="162">Y_01</tspan>
             </text>
             <text id="Y_03" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="265" y="166">Y_03</tspan>
+                <tspan x="265" y="162">Y_03</tspan>
             </text>
              <text id="Y_05" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="310" y="216">Y_05</tspan>
             </text>
             <text id="Y_07" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="400" y="194">Y_07</tspan>
+                <tspan x="400" y="190">Y_07</tspan>
             </text>
             <text id="Y_09" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="520" y="194">Y_09</tspan>
+                <tspan x="520" y="190">Y_09</tspan>
             </text>
             <text id="Y_15" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="440" y="264">Y_15</tspan>
@@ -7542,25 +7531,25 @@ let mimicscreendata = [
                 <tspan x="499" y="268">Y_17</tspan>
             </text>
             <text id="MAM_01" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="655" y="194">MAM_01</tspan>
+                <tspan x="655" y="190">MAM_01</tspan>
             </text>
             <text id="MAM_03" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="705" y="194">MAM_03</tspan>
+                <tspan x="705" y="190">MAM_03</tspan>
             </text>
             <text id="MAM_05" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="800" y="194">MAM_05</tspan>
+                <tspan x="800" y="190">MAM_05</tspan>
             </text>
             <text id="MAM_07" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="905" y="194">MAM_07</tspan>
+                <tspan x="905" y="190">MAM_07</tspan>
             </text>
             <text id="MAM_09" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="945" y="194">MAM_09</tspan>
+                <tspan x="945" y="190">MAM_09</tspan>
             </text>
             <text id="MAM_11" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="1045" y="194">MAM_11</tspan>
+                <tspan x="1045" y="190">MAM_11</tspan>
             </text>
              <text id="ANT_01" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="1160" y="194">ANT_01</tspan>
+                <tspan x="1160" y="190">ANT_01</tspan>
             </text>
             <text id="ANT_03" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="1230" y="214">ANT_03</tspan>
@@ -7577,16 +7566,16 @@ let mimicscreendata = [
                 <tspan x="110" y="260">RUI_16</tspan>
             </text>
             <text id="CRC_10" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="30" y="410">CRC_10</tspan>
+                <tspan x="30" y="412">CRC_10</tspan>
             </text>
             <text id="Y_12" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="95" y="410">Y_12</tspan>
+                <tspan x="95" y="412">Y_12</tspan>
             </text>
             <text id="Y_14" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="145" y="410">Y_14</tspan>
+                <tspan x="150" y="412">Y_14</tspan>
             </text>
             <text id="Y_16" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="275" y="302">Y_16</tspan>
+                <tspan x="272" y="284">Y_16</tspan>
             </text>
             <text id="Y_02" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="168" y="260">Y_02</tspan>
@@ -7622,7 +7611,7 @@ let mimicscreendata = [
                 <tspan x="943" y="364">MAM_12</tspan>
             </text>
             <text id="MAM_14" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="1045" y="364">MAM_14</tspan>
+                <tspan x="1030" y="364">MAM_14</tspan>
             </text>
             <text id="MAM_13" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="702" y="268">MAM_13</tspan>
@@ -7630,8 +7619,11 @@ let mimicscreendata = [
             <text id="MAM_15" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="768" y="265">MAM_15</tspan>
             </text>
+            <text id="MAM_16" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
+                <tspan x="1105" y="364">MAM_16</tspan>
+            </text>
             <text id="ANT_02" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
-                <tspan x="1160" y="364">ANT_02</tspan>
+                <tspan x="1180" y="364">ANT_02</tspan>
             </text>
             <text id="ANT_04" font-family="CourierNewPS-BoldMT, Courier New" font-size="9" font-weight="bold" fill="#808080">
                 <tspan x="1230" y="344">ANT_04</tspan>
@@ -7656,17 +7648,18 @@ let mimicscreendata = [
             <!-- VIA 1 -->
             <line x1="5" y1="322" x2="70" y2="322" class="TrackCircuit_CRC_09" stroke="#FFFF06" stroke-width="10"></line>
             <line x1="72" y1="322" x2="165" y2="322" class="TrackCircuit_Y_11" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="167" y1="322" x2="203" y2="322" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="200" y1="322" x2="270" y2="200" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="266" y1="200" x2="281" y2="200" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="167" y1="322" x2="204" y2="322" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="200" y1="324" x2="269" y2="198.5" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="265" y1="200" x2="281" y2="200" class="TrackCircuit_Y_13" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- VIA 2 -->
             <line x1="5" y1="397" x2="70" y2="397" class="TrackCircuit_CRC_10" stroke="#FFFF06" stroke-width="10"></line>
             <line x1="72" y1="397" x2="135" y2="397" class="TrackCircuit_Y_12" stroke="#FFFF06" stroke-width="10"></line>
             <line x1="137" y1="397" x2="200" y2="397" class="TrackCircuit_Y_14" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="202" y1="397" x2="223" y2="397" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="219" y1="398" x2="270" y2="308" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="266" y1="310" x2="302" y2="310" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="202" y1="397" x2="219" y2="397" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="215" y1="398" x2="274" y2="294" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="270" y1="295" x2="294" y2="295" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="290" y1="293" x2="297.4" y2="308" class="TrackCircuit_Y_16" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- Y NORMAL VIA -->
             <!-- VIA 1 -->
@@ -7752,8 +7745,9 @@ let mimicscreendata = [
             </g>
             <line x1="876" y1="350" x2="940" y2="350" class="TrackCircuit_MAM_10" stroke="#FFFF06" stroke-width="10"></line>
             <line x1="942" y1="350" x2="1002" y2="350" class="TrackCircuit_MAM_12" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="1004" y1="350" x2="1115" y2="350" class="TrackCircuit_MAM_14" stroke="#FFFF06" stroke-width="10"></line>
-            <line x1="1117" y1="350" x2="1230" y2="350" class="TrackCircuit_ANT_02" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="1004" y1="350" x2="1080" y2="350" class="TrackCircuit_MAM_14" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="1082" y1="350" x2="1160" y2="350" class="TrackCircuit_MAM_16" stroke="#FFFF06" stroke-width="10"></line>
+            <line x1="1162" y1="350" x2="1230" y2="350" class="TrackCircuit_ANT_02" stroke="#FFFF06" stroke-width="10"></line>
             <line x1="1232" y1="350" x2="1260" y2="350" class="TrackCircuit_ANT_04" stroke="#FFFF06" stroke-width="10"></line>
 
             <!-- VIA Z -->
@@ -7956,7 +7950,7 @@ let mimicscreendata = [
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_Y06" transform="translate(472, 389)">
+                <g id="Cancel_Y06" transform="translate(472, 386)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
@@ -8060,7 +8054,7 @@ let mimicscreendata = [
                 </g>
 
             <!-- SIGNALS MAMERA VIA 2 -->
-            <g id="Signal_MAM02" transform="translate(706, 367.5) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
+            <g id="Signal_MAM02" transform="translate(706, 366) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -8091,14 +8085,14 @@ let mimicscreendata = [
                     <rect id="rectangle" stroke="#000000" fill="#2b2d31" x="0.5" y="0.5" width="19" height="19"></rect>
                     <path d="M11.2540062,3.5 L16.732,8.785 L16.7439237,8.78585315 L18,10 L16.7439237,11.2141469 L16.732,11.214 L11.2540062,16.5 L10.3641547,15.6414685 L14.953,11.214 L2,11.2141469 L2,8.78585315 L14.952,8.785 L10.3641547,4.35853147 L11.2540062,3.5 Z" id="arrow" fill="#FFFF06" fill-rule="nonzero"></path>
                 </g>
-                <g id="Cancel_MAM04" transform="translate(882, 389)">
+                <g id="Cancel_MAM04" transform="translate(882, 386)">
                     <circle id="circle" stroke="#000000" fill="#2b2d31" cx="13" cy="13" r="12.5"></circle>
                     <path d="M4.51471863,21.4852814 L21.4852814,4.51471863 M4.51471863,4.51471863 L21.4852814,21.4852814" id="cross" stroke="#FFFF06"></path>
                 </g>
                 <text id="Y06" font-family="Consolas" font-size="11" font-weight="bold" fill="#E0E0E0">
                     <tspan x="863" y="387.5">F</tspan>
                 </text>
-            <g id="Signal_MAM06" transform="translate(1010, 367.5) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
+            <g id="Signal_MAM06" transform="translate(1010, 366) scale(-1, 1) translate(-291, -367.75)translate(282, 357)" stroke="#888888">
                 <polyline id="foot" stroke="#888888" points="18 0 18 15 12 15"></polyline>
                 <circle id="disc" fill="#1253C9" cx="-6" cy="15" r="6"></circle>
                 <circle id="whiteDisc" fill="#fff" cx="6.5" cy="15" r="6" display="none"></circle>
@@ -8219,7 +8213,7 @@ let mimicscreendata = [
                     <use fill="black" fill-opacity="1" filter="url(#filter-l6_a5lxqar-72)" xlink:href="#path-l6_a5lxqar-71"></use>
                     <use fill="#2b2d31" fill-rule="evenodd" xlink:href="#path-l6_a5lxqar-71"></use>
                 </g>
-                <text id="IDP" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
+                <text id="ZOO" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
                     <tspan x="11.9970703" y="21">ZOO</tspan>
                 </text>
             </g>
@@ -8228,7 +8222,7 @@ let mimicscreendata = [
                     <use fill="black" fill-opacity="1" filter="url(#filter-l6_a5lxqar-72)" xlink:href="#path-l6_a5lxqar-71"></use>
                     <use fill="#2b2d31" fill-rule="evenodd" xlink:href="#path-l6_a5lxqar-71"></use>
                 </g>
-                <text id="IDP" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
+                <text id="AJU" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
                     <tspan x="11.9970703" y="21">AJU</tspan>
                 </text>
             </g>
@@ -8237,7 +8231,7 @@ let mimicscreendata = [
                     <use fill="black" fill-opacity="1" filter="url(#filter-eh8zdmkqnr-74)" xlink:href="#path-eh8zdmkqnr-73"></use>
                     <use fill="#2b2d31" fill-rule="evenodd" xlink:href="#path-eh8zdmkqnr-73"></use>
                 </g>
-                <text id="TAK" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
+                <text id="ANT" font-family="CourierNewPS-BoldMT, Courier New" font-size="20" font-weight="bold" fill="#FFFF06">
                     <tspan x="11.9970703" y="21">ANT</tspan>
                 </text>
             </g>
@@ -8496,7 +8490,7 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_Y_08" transform="translate(390, 422)" opacity="0">
+            <g class="TrainDescriber_Y_08" transform="translate(400, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
@@ -8544,7 +8538,7 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_MAM_14" transform="translate(1045, 422)" opacity="0">
+            <g class="TrainDescriber_MAM_14" transform="translate(1030, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>
@@ -8562,7 +8556,13 @@ let mimicscreendata = [
                     <tspan x="6" y="13">-</tspan>
                 </text>
             </g>
-            <g class="TrainDescriber_ANT_02" transform="translate(1160, 422)" opacity="0">
+            <g class="TrainDescriber_MAM_16" transform="translate(1105, 422)" opacity="0">
+                <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
+                <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
+                    <tspan x="6" y="13">-</tspan>
+                </text>
+            </g>
+            <g class="TrainDescriber_ANT_02" transform="translate(1180, 422)" opacity="0">
                 <rect id="Rectangle" x="0" y="0" width="30" border="1" height="20" stroke="#000000" stroke-width="1"></rect>
                 <text id="0000" font-family="CourierNewPS-BoldMT, Courier New" font-size="15" font-weight="bold" fill="#E65100">
                     <tspan x="6" y="13">-</tspan>

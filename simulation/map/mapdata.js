@@ -23,7 +23,7 @@ let mapData = {
                 normal: "AJU_05",
                 reverse: "AJU_51"
             },
-            length: 1
+            length: 2
         },
         {
             name: "AJU_05",
@@ -56,7 +56,7 @@ let mapData = {
                 normal: "AJU_11",
                 reverse: "AJU_52"
             },
-            length: 1
+            length: 2
         },
         {
             name: "AJU_11",
@@ -67,7 +67,7 @@ let mapData = {
                 normal: "AJU_09",
                 reverse: "AJU_53"
             },
-            length: 1
+            length: 2
         },
         {
             name: "AJU_13",
@@ -91,7 +91,7 @@ let mapData = {
             name: "AJU_17",
             southbound: "AJU_15",
             northbound: "RUI_01",
-            length: 16
+            length: 14
         },
         //VÍA 2
         {
@@ -113,7 +113,7 @@ let mapData = {
                 normal: "AJU_06",
                 reverse: "AJU_CV"
             },
-            length: 3
+            length: 4
         },
         {
             name: "AJU_06",
@@ -124,13 +124,13 @@ let mapData = {
                 normal: "AJU_04",
                 reverse: "AJU_CV"
             },
-            length: 3
+            length: 2
         },
         {
             name: "AJU_08",
             southbound: "AJU_06",
             northbound: "AJU_10",
-            length: 2
+            length: 6
         },
         {
             name: "AJU_10",
@@ -142,19 +142,13 @@ let mapData = {
             shuntingPanels: {
                 northbound: "ZR2"
             },
-            length: 8
+            length: 21
         },
         {
             name: "AJU_12",
             southbound: "AJU_10",
-            northbound: "AJU_14",
-            length: 16
-        },
-        {
-            name: "AJU_14",
-            southbound: "AJU_12",
             northbound: "RUI_02",
-            length: 16
+            length: 14
         },
         {
             name: "AJU_CV",
@@ -195,13 +189,13 @@ let mapData = {
             shuntingPanels: {
                 southbound: "ZR3"
             },
-            length: 7
+            length: 14
         },
         {
             name: "RUI_03",
             southbound: "RUI_01",
             northbound: "RUI_05",
-            length: 3
+            length: 8
         },
         {
             name: "RUI_05",
@@ -212,7 +206,7 @@ let mapData = {
                 normal: "RUI_03",
                 reverse: "RUI_51"
             },
-            length: 4
+            length: 2
         },
         {
             name: "RUI_07",
@@ -223,13 +217,13 @@ let mapData = {
                 normal: "RUI_09",
                 reverse: "RUI_04"
             },
-            length: 2
+            length: 3
         },
         {
             name: "RUI_09",
             southbound: "RUI_07",
             northbound: "RUI_11",
-            length: 3
+            length: 4
         },
         {
             name: "RUI_11",
@@ -245,13 +239,13 @@ let mapData = {
             name: "RUI_13",
             southbound: "RUI_11",
             northbound: "RUI_15",
-            length: 1
+            length: 3
         },
         {
             name: "RUI_15",
             southbound: "RUI_13",
             northbound: "RUI_17",
-            length: 1
+            length: 4
         },
         {
             name: "RUI_17",
@@ -260,17 +254,17 @@ let mapData = {
             signals: {
                 southbound: "RUI07",//G
             },
-            length: 14
+            length: 21
         },
         //VIA 2
         {
             name: "RUI_02",
-            southbound: "AJU_14",
+            southbound: "AJU_12",
             northbound: "RUI_04",
             signals: {
                 northbound: "RUI02",//C
             },
-            length: 7
+            length: 18
         },
         {
             name: "RUI_04",
@@ -287,7 +281,7 @@ let mapData = {
             name: "RUI_06",
             southbound: "RUI_04",
             northbound: "RUI_08",
-            length: 2
+            length: 7
         },
         {
             name: "RUI_08",
@@ -311,13 +305,13 @@ let mapData = {
             name: "RUI_12",
             southbound: "RUI_10",
             northbound: "RUI_14",
-            length: 1
+            length: 7
         },
         {
             name: "RUI_14",
             southbound: "RUI_12",
             northbound: "RUI_16",
-            length: 3
+            length: 7
         },
         {
             name: "RUI_16",
@@ -326,7 +320,7 @@ let mapData = {
             signals: {
                 southbound: "RUI08",//F
             },
-            length: 12
+            length: 18
         },
         {
             name: "RUI_51",
@@ -520,7 +514,7 @@ let mapData = {
             signals: {
                 northbound: "Y01" //K
             },
-            length: 10
+            length: 14
         },
         {
             name: "Y_03",
@@ -554,7 +548,7 @@ let mapData = {
                 normal: "Y_13",
                 reverse: "Y_03"
             },
-            length: 4
+            length: 6
         },
         {
             name: "Y_07",
@@ -574,7 +568,7 @@ let mapData = {
             signals: {
                 southbound: "Y05" //J
             },
-            length: 16
+            length: 18
         },
         //VIA 2 - ADJUNTAS
         {
@@ -584,7 +578,7 @@ let mapData = {
             signals: {
                 northbound: "Y02" //C
             },
-            length: 10
+            length: 14
         },
         {
             name: "Y_04",
@@ -624,7 +618,7 @@ let mapData = {
                 normal: "Y_04",
                 reverse: "Y_16"
             },
-            length: 4
+            length: 6
         },
         {
             name: "Y_08",
@@ -656,7 +650,7 @@ let mapData = {
                 normal: "Y_07",
                 reverse: "Y_08"
             },
-            length: 1
+            length: 2
         },
         {
             name: "Y_17",
@@ -666,7 +660,7 @@ let mapData = {
                 southbound: "Y07", //R
                 northbound: "SP5"
             },
-            length: 8
+            length: 7
         },
         //MAMERA
         //VIA 1
@@ -674,7 +668,7 @@ let mapData = {
             name: "MAM_01",
             southbound: "Y_09",
             northbound: "MAM_03",
-            length: 12
+            length: 14
         },
         {
             name: "MAM_03",
@@ -683,7 +677,7 @@ let mapData = {
             signals: {
                 northbound: "MAM01" //H
             },
-            length: 12
+            length: 18
         },
         {
             name: "MAM_05",
@@ -694,7 +688,7 @@ let mapData = {
                 normal: "MAM_03",
                 reverse: "MAM_15"
             },
-            length: 3
+            length: 4
         },
         {
             name: "MAM_07",
@@ -718,14 +712,14 @@ let mapData = {
             name: "MAM_11",
             southbound: "MAM_09",
             northbound: "ANT_01",
-            length: 8
+            length: 14
         },
         //VIA 2
         {
             name: "MAM_02",
             southbound: "Y_10",
             northbound: "MAM_04",
-            length: 12
+            length: 14
         },
         {
             name: "MAM_04",
@@ -734,13 +728,13 @@ let mapData = {
             signals: {
                 northbound: "MAM02" //E
             },
-            length: 8
+            length: 12
         },
         {
             name: "MAM_06",
             southbound: "MAM_04",
             northbound: "MAM_08",
-            length: 4
+            length: 6
         },
         {
             name: "MAM_08",
@@ -774,8 +768,14 @@ let mapData = {
         {
             name: "MAM_14",
             southbound: "MAM_12",
+            northbound: "MAM_16",
+            length: 7
+        },
+        {
+            name: "MAM_16",
+            southbound: "MAM_14",
             northbound: "ANT_02",
-            length: 8
+            length: 7
         },
         //VIA Z
         {
@@ -797,7 +797,7 @@ let mapData = {
                 normal: "MAM_05",
                 reverse: "MAM_08"
             },
-            length: 1
+            length: 2
         },
         //ANTIMANO
         //VIA 1
@@ -887,7 +887,7 @@ let mapData = {
         //VIA 2
         {
             name: "ANT_02",
-            southbound: "MAM_14",
+            southbound: "MAM_16",
             northbound: "ANT_04",
             length: 12
         },
