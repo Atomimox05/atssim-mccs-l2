@@ -28,3 +28,111 @@
     width: 320px;
     text-align: left;
 }
+
+.alarmfilters {
+    position: absolute;
+    left: 942px;
+    top: 493px;
+    width: 274px;
+    height: 303px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    background-color: #111214;
+    color: #e0e0e0;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.alarmfilters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #3a3d42;
+    padding-bottom: 6px;
+    font-size: 13px;
+}
+
+.alarmfilters-count {
+    font-size: 11px;
+    color: #9aa5b1;
+}
+
+.alarmfilters-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px 6px;
+    background-color: #1b1d21;
+    color: #e0e0e0;
+    border: 1px solid #4a4e54;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.alarmfilters-search:focus {
+    outline: none;
+    border-color: #8ab4f8;
+}
+
+.alarmfilters-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.alarmfilter-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    user-select: none;
+    padding: 2px 3px;
+}
+
+.alarmfilter-item:hover {
+    background-color: #1d2024;
+}
+
+.alarmfilter-item input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.alarmfilter-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.alarmfilters-actions {
+    display: flex;
+    gap: 6px;
+    padding-top: 4px;
+    border-top: 1px solid #3a3d42;
+}
+
+.alarmfilter-btn {
+    flex: 1;
+    height: 24px;
+    background-color: #1b1d21;
+    color: #e0e0e0;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.alarmfilter-btn:hover {
+    background-color: #2a2d33;
+}
+
+.alarmfilter-btn-clear {
+    color: #ff8a80;
+}
